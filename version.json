@@ -1,6 +1,18 @@
 {
-  "version": "AI_W_2.7.2",
-  "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/ai_window.py",
+  "blocked": {},
+  "latest": "AI_W_2.7.2",
+  "notes": "Windows support, streaming answers, quick actions, local OCR, new-chat tab",
+  "schema": 2,
   "sha256": "53f49e9d6d5bb1d8db2841169120a7f39ba908689daaf70df87d51b0c698a6a5",
-  "notes": "Windows support, streaming answers, quick actions, local OCR, new-chat tab"
+  "signature": "T9LYY6dEJjKz9sHYqv5H8G1C8ARciI+Tufr+kXYBtvrCRR4Shhjh7PnqEozE/pXyg+Fs25R8/gnhu0uG1QclAw==",
+  "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/ai_window.py",
+  "version": "AI_W_2.7.2",
+  "versions": {
+    "AI_W_2.7.2": {
+      "notes": "Windows support, streaming answers, quick actions, local OCR, new-chat tab",
+      "released": "2026-12-02",
+      "sha256": "53f49e9d6d5bb1d8db2841169120a7f39ba908689daaf70df87d51b0c698a6a5",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/ai_window.py"
+    }
+  }
 }

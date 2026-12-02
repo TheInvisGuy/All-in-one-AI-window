@@ -1,0 +1,15 @@
+# Never commit the update-manifest signing key, from anywhere it might land.
+manifest_signing_private_key*
+*.pem
+
+# Local-only, per-user files
+ai_window_config.json
+ai_window_info.txt
+ai_window_update.py
+version_manifest_cache.json
+*.bak
+*.new
+__pycache__/
+build/
+dist/
+*.spec
