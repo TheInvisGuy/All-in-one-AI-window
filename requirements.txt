@@ -1,0 +1,8 @@
+# Core, all platforms
+requests>=2.31
+Pillow>=10.0
+cryptography>=42.0  # verifies the signed update manifest (updates/update_manager.py)
+
+# Linux only: hotkeys (/dev/input) and typing (/dev/uinput)
+evdev>=1.6; sys_platform == "linux"
+PyGObject>=3.46; sys_platform == "linux"
