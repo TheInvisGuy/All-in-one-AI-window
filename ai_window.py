@@ -350,7 +350,7 @@ DEFAULTS = {
     "ui_scale": "auto",           # interface size: auto, or 100% ... 300% (for high-resolution screens)
 }
 
-VERSION = "AI_W_2.7.2"
+VERSION = "AI_W_2.7.3"
 
 # Shown in the "What's new" window after an update (and listed in the update notes of your version.json).
 WHATS_NEW = {
@@ -369,6 +369,11 @@ WHATS_NEW = {
         "Refresh: if your version gets a new build, the update area offers to reinstall it (or does it by "
         "itself if you tick the box).",
         "The settings tabs open faster, and this window shows what changed after every update.",
+    ],
+    "AI_W_2.7.3": [
+        "This is the last version of the 2.7 series. All new features and updates will come to the new 3.0 "
+        "client, which is in development.",
+        "3.0 will be a one-time payment: \u20ac4.99 at release, and \u20ac7.99 after that.",
     ],
 }
 
@@ -5464,7 +5469,7 @@ class AIWindow:
         body.tag_configure("n", foreground=MENU_HINT, spacing3=S(8))
         body.tag_configure("b", lmargin1=S(4), lmargin2=S(20), spacing3=S(7))
         body.insert("end", f"AI Window {VERSION.replace('AI_W_', '')}\n", "h")
-        if notes:
+        if notes and not WHATS_NEW.get(VERSION):  # (the built-in text below already says it)
             body.insert("end", notes + "\n", "n")
         for item in WHATS_NEW.get(VERSION, []):
             body.insert("end", "\u2022  " + item + "\n", "b")

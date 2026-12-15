@@ -1,6 +1,38 @@
 {
-  "version": "AI_W_2.7.2",
+  "version": "AI_W_2.7.3",
   "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/ai_window.py",
-  "sha256": "53f49e9d6d5bb1d8db2841169120a7f39ba908689daaf70df87d51b0c698a6a5",
-  "notes": "Windows support, streaming answers, quick actions, local OCR, new-chat tab"
+  "sha256": "8d91107fa8a42de5b12530d23c7f06b14cf3d339f452fda23a416d0d1b092f01",
+  "notes": "Last version of the 2.7 series. All new features and updates will come to the new 3.0 client, which is in development. 3.0 will be a one-time payment: €4.99 at release, then €7.99.",
+  "versions": [
+    {
+      "version": "AI_W_2.7.3",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/versions/ai_window_AI_W_2.7.3.py",
+      "sha256": "8d91107fa8a42de5b12530d23c7f06b14cf3d339f452fda23a416d0d1b092f01",
+      "notes": "Last version of the 2.7 series. All new features and updates will come to the new 3.0 client, which is in development. 3.0 will be a one-time payment: €4.99 at release, then €7.99."
+    },
+    {
+      "version": "AI_W_2.7.2",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/versions/ai_window_AI_W_2.7.2.py",
+      "sha256": "53f49e9d6d5bb1d8db2841169120a7f39ba908689daaf70df87d51b0c698a6a5",
+      "notes": "Windows support, streaming answers, quick actions, local OCR, new-chat tab"
+    },
+    {
+      "version": "AI_W_2.7.1",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/versions/ai_window_AI_W_2.7.1.py",
+      "sha256": "a6b0691014385c49c9ff3dcf499caaeb30f2fd8b01669d3dee4e9fb110ade651",
+      "notes": "Bug fixes."
+    },
+    {
+      "version": "AI_W_2.7",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/versions/ai_window_AI_W_2.7.py",
+      "sha256": "06a80c10726c721210f107ffc556cf076b403f039e4c0cb26159a251b73447f7",
+      "notes": "Window outline, open/close animations, animated smoke menus, open on start. Versions below 2.6 are no longer offered."
+    },
+    {
+      "version": "AI_W_2.6",
+      "url": "https://raw.githubusercontent.com/TheInvisGuy/All-in-one-AI-window/main/versions/ai_window_AI_W_2.6.py",
+      "sha256": "6b1fb163074d8ad7b6fc174ac2438b6eba49fa55f1063a5ae37c8b2ff90fe5e6",
+      "notes": "Version 2.6."
+    }
+  ]
 }
